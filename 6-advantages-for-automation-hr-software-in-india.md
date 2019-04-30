@@ -1,6 +1,6 @@
 # 6-advantages-for-automation-hr-software-in-india
 
-HRMS is standing for the Human Resource Management System which is mainly a vital path to manage employees in the organization. HRMS play an important role in providing the system in the organization. HRMS main work is focused on issues related to employees which include employment, compensation, performances, development of the organization, health issues, motivation, administration, and employee training.
+HRMS is standing for the [Human Resource Management System](http://www.mindztechnology.com/blog/hr-software-in-india) which is mainly a vital path to manage employees in the organization. HRMS play an important role in providing the system in the organization. HRMS main work is focused on issues related to employees which include employment, compensation, performances, development of the organization, health issues, motivation, administration, and employee training.
 Every organization and business wants to grow, and for that organization looks for appropriate employees. In such a situation, HR comes into the action and plays an important role to provide appropriate manpower for the company
 
 ## Some outstanding features of HRMS:
